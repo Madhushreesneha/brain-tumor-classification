@@ -1,1 +1,5 @@
-Brain tumor dataset
+BrainTumerDataset/
+Best_BrainTumor_Model.pkl
+LabelEncoder.pkl
+Model_Comparison.csv
+Scaler.pkl
