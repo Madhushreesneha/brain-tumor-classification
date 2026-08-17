@@ -1,0 +1,11 @@
+Image Name,Predicted Class,Confidence (%)
+Te-me_50.jpg,meningioma,100.0
+Te-me_51.jpg,meningioma,96.0
+Te-me_52.jpg,meningioma,100.0
+Te-me_53.jpg,meningioma,69.0
+Te-no_73.jpg,notumor,95.0
+Te-no_74.jpg,notumor,98.0
+Te-no_75.jpg,notumor,61.0
+Te-pi_37.jpg,pituitary,58.0
+Te-pi_38.jpg,pituitary,80.0
+Te-pi_39.jpg,pituitary,82.0
